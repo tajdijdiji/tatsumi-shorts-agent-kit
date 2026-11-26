@@ -1,0 +1,27 @@
+# 鍵・設定
+.env
+.env.*
+.mcp.json
+
+# 出力物・作業ファイル
+*.mp4
+*.mov
+*.aiff
+*.wav
+*.mp3
+*_parts/
+output/
+work/
+
+# 自分で用意した画像（サンプル以外）
+images/
+
+# OS・Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# エージェントの作業フォルダ（1本ごとの台本・画像・動画）
+episodes/
+*.bak
+.claude/settings.local.json
